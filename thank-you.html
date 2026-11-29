@@ -1,176 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Application Received — Soren Rho</title>
-<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment Received | Soren Rho</title>
+<meta name="description" content="Payment received for the Soren Rho Creative Ops Reset. Your written intake is the next step.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://sorenrho.com/thank-you.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-html{font-size:16px}
-body{
-  font-family:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,sans-serif;
-  color:#1A2636;
-  background:#F0F0EB;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-  min-height:100vh;
-  display:flex;
-  flex-direction:column;
-}
-
 :root{
-  --navy:    #0C1B28;
-  --ink:     #1A2636;
-  --stone:   #3C4E5E;
-  --drift:   #68798A;
-  --rule:    #C4CDD6;
-  --shore:   #DDE3E9;
-  --foam:    #EAEEF1;
-  --paper:   #F0F0EB;
-  --white:   #FAFAF7;
-  --brass:   #8B7340;
-  --brass-lt:#A89262;
-  --steel:   #2E5986;
-  --steel-lt:#4A7AB5;
-  --steel-dk:#1C3D5E;
-  --max-w:   1140px;
-  --px:      24px;
+  --navy:#12283a;
+  --teal:#2a5a66;
+  --teal-soft:#9fd3db;
+  --ink:#20272e;
+  --soft:#5a6670;
+  --paper:#f5f1e8;
+  --paper-strong:#ede7d9;
+  --panel:#fffdf8;
+  --line:rgba(18,40,58,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:17px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--teal);text-decoration:none}
+a:hover{color:var(--navy);text-decoration:underline}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}
+.skip:focus{left:12px;top:12px;position:fixed;z-index:100;background:#fff;color:var(--navy);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,241,232,.9);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{
+  max-width:1180px;margin:0 auto;padding:16px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:12px;
+  color:var(--navy);font-family:'Newsreader',serif;font-size:1.24rem;font-weight:600;
+}
+.brand:hover{text-decoration:none;color:var(--navy)}
+.back{
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);
 }
 
-/* Paper grain */
-body::after{
-  content:'';position:fixed;inset:0;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
-  pointer-events:none;z-index:9999;opacity:0.4;
-}
-
-/* Grid texture */
-body::before{
-  content:'';position:fixed;inset:0;
-  background-image:
-    linear-gradient(rgba(44,89,134,0.03) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(44,89,134,0.03) 1px,transparent 1px);
-  background-size:56px 56px;
-  pointer-events:none;z-index:0;
-}
-
-a{text-decoration:none;color:inherit}
-
-.wrap{max-width:var(--max-w);margin:0 auto;padding:0 var(--px)}
-
-/* Logo */
-.logo{
-  font-size:1.05rem;font-weight:700;
-  letter-spacing:-0.02em;color:var(--navy);
-}
-.logo em{font-style:normal;color:var(--brass)}
-
-/* Header */
-.hdr{
-  position:fixed;top:0;left:0;width:100%;z-index:100;
-  background:rgba(240,240,235,.92);
-  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--shore);
-}
-.hdr-inner{
-  max-width:var(--max-w);margin:0 auto;
-  padding:14px var(--px);
-  display:flex;align-items:center;justify-content:center;
-}
-
-/* Main content */
-.ty-main{
-  flex:1;
-  display:flex;align-items:center;justify-content:center;
-  padding:120px var(--px) 80px;
-  position:relative;z-index:1;
-}
-.ty-card{
-  max-width:540px;width:100%;
-  background:var(--white);
-  border:1px solid var(--shore);
-  padding:56px 48px;
-  text-align:center;
-}
-.ty-label{
-  font-family:'IBM Plex Mono',monospace;
-  font-size:0.62rem;font-weight:500;
-  text-transform:uppercase;letter-spacing:0.2em;
-  color:var(--brass);
-  margin-bottom:1.25rem;
-}
-.ty-card h1{
-  font-size:clamp(1.4rem,3vw,1.8rem);
-  font-weight:700;line-height:1.15;
-  letter-spacing:-0.02em;color:var(--navy);
-  margin-bottom:1.25rem;
-}
-.ty-card p{
-  font-size:.92rem;line-height:1.75;
-  color:var(--drift);max-width:420px;
-  margin:0 auto;
-}
-.ty-hr{
-  width:36px;height:1.5px;
-  background:var(--brass);
-  margin:1.5rem auto;
-}
-
-/* Footer */
-.footer{
+.page-head{
   background:var(--navy);
-  border-top:1px solid rgba(255,255,255,.04);
-  padding:36px 0;position:relative;z-index:1;
+  color:#fff;
 }
-.footer-inner{
-  display:flex;flex-direction:column;
-  align-items:center;text-align:center;gap:14px;
+.page-head .inner{
+  max-width:760px;margin:0 auto;padding:72px 24px 64px;
 }
-.footer-email{font-size:.75rem;color:rgba(255,255,255,.2)}
-.footer-legal{font-size:.62rem;color:rgba(255,255,255,.1);margin-top:1rem;text-align:center}
-.footer .logo{color:rgba(255,255,255,.7)}
-.footer .logo em{color:rgba(255,255,255,.25)}
+.eyebrow{
+  margin:0 0 14px;color:var(--teal-soft);
+  font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+}
+h1{
+  margin:0 0 14px;
+  font-family:'Newsreader',serif;font-weight:500;
+  font-size:clamp(2.4rem,5vw,3.4rem);line-height:1.02;letter-spacing:-.025em;
+}
+.updated{margin:0;color:rgba(255,255,255,.7);font-size:.93rem}
 
-@media(min-width:768px){
-  :root{--px:44px}
-  html{font-size:17px}
+main{max-width:760px;margin:0 auto;padding:56px 24px 72px}
+
+.summary{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-left:3px solid var(--teal);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:22px 24px;
+  margin-bottom:48px;
 }
-@media(min-width:1024px){
-  :root{--px:64px}
+.summary h2{
+  margin:0 0 10px;font-family:'Inter',sans-serif;font-size:.82rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--teal);
+}
+.summary ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.summary li{position:relative;padding-left:18px;color:var(--navy);font-size:.97rem}
+.summary li::before{
+  content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:50%;
+  background:var(--teal);transform:translateY(-50%);
+}
+
+section{padding:32px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0;padding-top:0}
+section h2{
+  margin:0 0 14px;
+  font-family:'Newsreader',serif;font-weight:500;
+  font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;color:var(--navy);
+}
+.num{
+  display:block;margin-bottom:6px;
+  font-family:'Inter',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.14em;
+  color:var(--teal);
+}
+section p{margin:0 0 14px;color:var(--ink);max-width:66ch}
+section p:last-child{margin-bottom:0}
+
+.contact{
+  margin-top:48px;padding:24px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+}
+.contact p{margin:0;color:var(--soft)}
+
+footer{border-top:1px solid var(--line);padding:32px 24px 48px}
+footer .inner{max-width:760px;margin:0 auto}
+footer p{margin:0 0 8px;color:var(--soft);font-size:.9rem}
+
+@media (max-width:760px){
+  .page-head .inner{padding:52px 24px 44px}
+  main{padding:40px 24px 56px}
+  section h2{font-size:1.45rem}
+}
+@media print{
+  .header,.skip{display:none}
+  .page-head{background:none;color:var(--ink)}
+  .page-head .eyebrow,.updated{color:var(--soft)}
+  body{background:#fff}
 }
 </style>
 </head>
 <body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="header"><div class="wrap">
+<a href="/" class="brand" aria-label="Soren Rho home"><svg width="20" height="30" viewBox="0 0 28 40" fill="none" aria-hidden="true">
+        <path d="M9 38 L12 12 L16 12 L19 38 Z" stroke="#12283a" stroke-width="2" stroke-linejoin="round"/>
+        <line x1="10.2" y1="28" x2="17.8" y2="28" stroke="#12283a" stroke-width="1.4"/>
+        <line x1="11" y1="20" x2="17" y2="20" stroke="#12283a" stroke-width="1.4"/>
+        <rect x="10.5" y="5" width="7" height="7" stroke="#12283a" stroke-width="2"/>
+        <path d="M9.5 5 L14 1 L18.5 5 Z" fill="#12283a"/>
+        <line x1="6" y1="38" x2="22" y2="38" stroke="#12283a" stroke-width="2"/>
+        <line x1="10.5" y1="8.5" x2="4" y2="6.5" stroke="#2a5a66" stroke-width="1.3"/>
+        <line x1="17.5" y1="8.5" x2="24" y2="6.5" stroke="#2a5a66" stroke-width="1.3"/>
+      </svg>
+      Soren Rho</a>
+<a class="back" href="/">&larr; Back to home</a>
+</div></header>
+<div class="page-head"><div class="inner">
+<p class="eyebrow">Soren Rho</p>
+<h1>Payment received</h1>
+<p class="updated">Creative Ops Reset — next step: your written intake</p>
+</div></div>
+<main id="main">
 
-<header class="hdr">
-  <div class="hdr-inner">
-    <a href="/" class="logo">Soren<em>Rho</em></a>
-  </div>
-</header>
+<aside class="summary" aria-label="Summary"><h2>In short</h2><ul>
+<li>Payment received. No call is needed, and no application is pending.</li>
+<li>Your written intake is the next step. The intake link is on its way to your inbox within one business day.</li>
+<li>We review your completed intake within 2 business days and confirm fit in writing.</li>
+<li>If the Reset is not a fit, we refund all payments in full.</li>
+</ul></aside>
+<section><h2>Payment received</h2>
+<p>Thank you. Your payment for the Creative Ops Reset has been received, and your place is held.</p>
+<p>The next step is a short written intake: five questions about what you make, how much of it, where it stalls, who decides, and what tools you already use. You can also send a sample brief, an approval thread, a tool export, or an org chart. The intake link is on its way to the email address you used at checkout, within one business day. If it does not arrive, contact us and we will resend it.</p>
+<p>Need an NDA before sending anything? Reply to the intake email and say so. We'll send one first, and nothing is due from you until it's signed.</p>
+<p>We review each completed intake within two (2) business days, before any analysis begins, and confirm fit in writing. If we determine the Reset is not a fit, we will tell you in writing and refund all payments in full. No analysis or deliverables will be provided.</p>
+<p>Once fit is confirmed, the 10-business-day delivery clock starts. If you began with the $2,500 initial payment, the remaining $5,000 is due before the Reset pack is released, and delivery is on day 10 or on receipt of the balance, whichever is later.</p>
+</section>
 
-<main class="ty-main">
-  <div class="ty-card">
-    <div class="ty-label">Confirmation</div>
-    <h1>Your application has been received.</h1>
-    <div class="ty-hr"></div>
-    <p>If your situation is a fit, you'll hear from us within 2 business days with a link to book your paid diagnostic session.</p>
-  </div>
+<div class="contact"><p>Questions? Contact <a href="mailto:hello@sorenrho.com">hello@sorenrho.com</a>.</p></div>
 </main>
-
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer-inner">
-      <a href="/" class="logo">Soren<em>Rho</em></a>
-      <span class="footer-email">hello@sorenrho.com</span>
-    </div>
-    <p class="footer-legal">&copy; 2026 Pixique LLC d/b/a Soren Rho. All rights reserved.</p>
-  </div>
-</footer>
-
+<footer><div class="inner">
+<p><a href="/">Home</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+<p>&copy; 2026 Pixique LLC d/b/a Soren Rho</p>
+</div></footer>
 </body>
 </html>
