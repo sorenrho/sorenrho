@@ -3,9 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Soren Rho | Creative Operations Systems</title>
-<meta name="description" content="Soren Rho designs customized workflows, governance, and production systems for creative and marketing organizations managing complex, high-volume work.">
+<title>Soren Rho | Creative Operations Consultant — Fixed-Fee Creative Ops Reset</title>
+<meta name="description" content="Creative operations consultant. Fixed-fee Creative Ops Reset: a written read of where work stalls, in 10 business days. $7,500, no call needed.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://sorenrho.com/">
+<meta property="og:title" content="Soren Rho | Creative Operations Consultant">
+<meta property="og:description" content="Fixed-fee Creative Ops Reset: a written read of where work stalls, in 10 business days. $7,500, no call needed.">
+<meta property="og:image" content="https://sorenrho.com/og-image.jpg">
+<meta property="og:url" content="https://sorenrho.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Soren Rho",
+      "legalName": "Pixique LLC d/b/a Soren Rho",
+      "url": "https://sorenrho.com",
+      "email": "hello@sorenrho.com",
+      "description": "Creative operations consultant. Fixed-fee Creative Ops Reset: a written read of where work stalls, in 10 business days. $7,500, no call needed."
+    },
+    {
+      "@type": "Service",
+      "name": "Creative Ops Reset",
+      "serviceType": "Creative operations audit",
+      "provider": {"@type": "Organization", "name": "Soren Rho", "url": "https://sorenrho.com"},
+      "areaServed": "US",
+      "description": "A fixed-fee written read that shows where creative delivery is breaking, why, and what to fix first. In writing, 10 business days from confirmed fit. No call needed.",
+      "offers": {"@type": "Offer", "price": "7500", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://sorenrho.com/#start-reset"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Can we pay immediately?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pay the $7,500 Reset fee in full through Stripe or begin with a $2,500 initial payment credited toward the full fee. Corporate buyers may request an invoice, ACH payment, purchase-order processing, or vendor onboarding."}},
+        {"@type": "Question", "name": "What happens during the 10 business days?", "acceptedAnswer": {"@type": "Answer", "text": "Soren Rho reads how work flows now from a short written intake. No interviews, no fit call. We score it, name the 3-5 gaps that matter most, and deliver the Reset in writing with a 90-day roadmap and a video walkthrough. The 10 business days start when fit is confirmed in writing."}},
+        {"@type": "Question", "name": "What do we need to send?", "acceptedAnswer": {"@type": "Answer", "text": "Five written answers, plus anything that shows how work moves now: a sample brief, an approval thread, a tool export, or an org chart. No interviews, no calls, no meeting."}},
+        {"@type": "Question", "name": "Who does the work, and is it confidential?", "acceptedAnswer": {"@type": "Answer", "text": "One lead owns the read from start to finish. Specialists come in for one piece only, when needed. Your intake, briefs, and Reset are treated as confidential, and an NDA can be signed before you send anything."}},
+        {"@type": "Question", "name": "What if we are not a fit?", "acceptedAnswer": {"@type": "Answer", "text": "We review your intake within 2 business days, before any analysis begins. If the Reset isn't a fit, we tell you in writing and refund your payment in full. Once we confirm fit in writing, work begins and the fee is non-refundable. If you change your mind before fit is confirmed, contact us within 14 days of payment for a refund, less a $250 processing fee."}},
+        {"@type": "Question", "name": "What does the initial payment cover?", "acceptedAnswer": {"@type": "Answer", "text": "The $2,500 initial payment is credited in full toward the $7,500 Reset. The remaining $5,000 is due before the Reset pack is released. Delivery is 10 business days from confirmed fit, or on receipt of the balance, whichever is later."}}
+      ]
+    }
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
@@ -24,7 +67,7 @@
   --panel:#fffdf8;
   --white:#ffffff;
   --maxw:1180px;
-  --radius:22px;
+  --radius:14px;
   --shadow:0 18px 54px rgba(18,40,58,.10);
 }
 *{box-sizing:border-box}
@@ -78,15 +121,22 @@ ul{margin:0;padding:0;list-style:none}
   color:var(--teal);
   font-size:12px;
   font-weight:700;
-  letter-spacing:.16em;
+  letter-spacing:.08em;
   text-transform:uppercase;
 }
-.eyebrow::before{
-  content:"";
-  width:28px;
-  height:1px;
-  background:currentColor;
+.field-note{
+  border-left:3px solid var(--teal);
+  background:var(--panel);
+  padding:18px 20px;
+  border-radius:0 14px 14px 0;
+  max-width:62ch;
+  font-family:'Newsreader',serif;
+  font-size:1.12rem;
+  line-height:1.55;
+  color:var(--navy);
+  box-shadow:none;
 }
+.field-note span{display:block;margin-top:10px;font-family:'Inter',system-ui,sans-serif;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
 .section{
   position:relative;
   z-index:1;
@@ -119,12 +169,12 @@ section[id]{
   justify-content:center;
   min-height:52px;
   padding:0 22px;
-  border-radius:999px;
+  border-radius:10px;
   border:1px solid transparent;
-  font-size:.82rem;
-  font-weight:700;
-  letter-spacing:.12em;
-  text-transform:uppercase;
+  font-size:.95rem;
+  font-weight:600;
+  letter-spacing:0;
+  text-transform:none;
   transition:transform .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
 }
 .btn:hover{transform:translateY(-1px)}
@@ -155,6 +205,9 @@ section[id]{
 .rule-list article:first-child{border-top:0}
 .rule-list h3{font-size:1.14rem;margin-bottom:8px}
 .rule-list p{color:var(--soft);margin:0}
+.layer-tag{color:var(--teal);font-size:.82rem;font-weight:600;margin:4px 0 6px}
+.sample-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.payoff{background:var(--panel);border:1px solid rgba(18,40,58,.10);border-radius:14px;padding:18px 20px;margin-top:20px}
 .wave{
   display:block;
   width:100%;
@@ -301,7 +354,7 @@ section[id]{
   padding:28px;
   background:linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.04));
   border:1px solid rgba(255,255,255,.14);
-  border-radius:30px;
+  border-radius:14px;
   box-shadow:var(--shadow);
   backdrop-filter:blur(16px);
 }
@@ -327,10 +380,10 @@ section[id]{
   display:block;
   margin-bottom:6px;
   color:var(--teal-soft);
-  font-size:.74rem;
-  font-weight:700;
-  letter-spacing:.16em;
-  text-transform:uppercase;
+  font-size:.88rem;
+  font-weight:600;
+  letter-spacing:0;
+  text-transform:none;
 }
 .hero-point p{
   color:#fff;
@@ -505,13 +558,13 @@ section[id]{
   display:inline-flex;
   align-self:flex-start;
   margin-bottom:14px;
-  padding:6px 10px;
-  border-radius:999px;
-  background:rgba(18,40,58,.08);
-  color:var(--navy);
-  font-size:.72rem;
+  padding:0;
+  border-radius:0;
+  background:none;
+  color:var(--teal);
+  font-size:.82rem;
   font-weight:700;
-  letter-spacing:.12em;
+  letter-spacing:.06em;
   text-transform:uppercase;
 }
 .service-card.start-here .service-kicker{
@@ -570,7 +623,7 @@ section[id]{
 }
 .commitment-grid{
   display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:18px;
   margin-top:34px;
 }
@@ -848,7 +901,7 @@ section[id]{
 
 .faq-grid{
   display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:18px;
   margin-top:32px;
 }
@@ -944,6 +997,7 @@ footer p{
   .service-grid,
   .commitment-grid,
   .cap-grid,
+  .sample-grid,
   .steps,
   .flow-grid,
   .fit-grid,
@@ -1010,7 +1064,7 @@ button:focus-visible,
       <a href="#services">Services</a>
       <a href="#producer-os">Producer OS</a>
       <a href="#about">About</a>
-      <a class="btn btn-primary" href="#start-diagnosis">Start a Diagnosis</a>
+      <a class="btn btn-primary" href="#start-reset">Start a Reset</a>
     </nav>
   </div>
 </header>
@@ -1024,14 +1078,15 @@ button:focus-visible,
     <div class="poster" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Creative Operations</p>
+        <p class="eyebrow">Creative Operations Consultant</p>
         <h1>Your creative team has outgrown its operating system.</h1>
-        <p>Soren Rho designs the workflows, governance, and production systems that help marketing and creative organizations deliver more work with fewer delays, missed handoffs, and approval bottlenecks.</p>
+        <p>Most creative teams do not need more people. They need someone to say who decides what, and when, so work stops drifting. Soren Rho builds that. How work gets requested, who owns it, and how it gets approved.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#start-diagnosis">Start a Creative Operations Diagnosis</a>
-          <a class="btn btn-secondary" href="#producer-os">See the Producer OS</a>
+          <a class="btn btn-primary" href="#start-reset">Start a Creative Ops Reset</a>
+          <a class="btn btn-secondary" href="#sample-reset">See what the Reset delivers</a>
         </div>
-        <p class="support">Built for organizations managing recurring, multi-stakeholder creative and marketing work.</p>
+        <p class="support">$7,500 fixed. $2,500 to book. Delivered in writing, 10 business days from confirmed fit (within 2 business days of your intake). No call needed. 5-question intake after checkout.</p>
+        <p class="support">For teams fixing Workfront intake, approval bottlenecks, or AI content review. Built for organizations managing recurring, multi-stakeholder creative and marketing work.</p>
       </div>
       <aside class="hero-side" aria-label="What Soren Rho addresses">
         <div class="lighthouse-mark" aria-hidden="true">
@@ -1048,15 +1103,15 @@ button:focus-visible,
         </div>
         <div class="hero-point">
           <span class="tag">Where work breaks</span>
-          <p>Work enters through multiple channels without a complete brief, clear priority, or defined owner.</p>
+          <p>A brief shows up in Slack, in email, and in a meeting. Three versions. None of them complete.</p>
         </div>
         <div class="hero-point">
           <span class="tag">What gets defined</span>
-          <p>Ownership, review gates, timelines, and escalation paths become explicit.</p>
+          <p>One owner per step. One deadline. One place where the decision gets recorded.</p>
         </div>
         <div class="hero-point">
           <span class="tag">What improves</span>
-          <p>Teams gain a working model they can run, measure, teach, and improve.</p>
+          <p>The team can run it without asking the same person every time.</p>
         </div>
       </aside>
     </div>
@@ -1068,7 +1123,6 @@ button:focus-visible,
   <section class="section">
     <div class="wrap problem-layout">
       <div class="problem-intro">
-        <p class="eyebrow">The Real Bottleneck</p>
         <h2>The team is not the problem. The system is.</h2>
         <p class="intro">Creative work rarely fails because the team lacks talent. It fails between requests, departments, reviews, decisions, and handoffs.</p>
       </div>
@@ -1076,30 +1130,32 @@ button:focus-visible,
         <div class="problem-list">
           <article>
             <div class="problem-num">01</div>
-            <div><h3>Incomplete requests</h3><p>Work begins before the brief, assets, scope, or decision-makers are ready.</p></div>
+            <div><h3>Incomplete requests</h3><p class="layer-tag">Layer 1 · Intake and readiness</p><p>Work begins before the brief, assets, scope, or decision-makers are ready.</p></div>
           </article>
           <article>
             <div class="problem-num">02</div>
-            <div><h3>Unclear ownership</h3><p>Multiple people are involved, but no one owns the next decision.</p></div>
+            <div><h3>Unclear ownership</h3><p class="layer-tag">Layer 2 · Roles and decision rights</p><p>Multiple people are involved, but no one owns the next decision.</p></div>
           </article>
           <article>
             <div class="problem-num">03</div>
-            <div><h3>Approval bottlenecks</h3><p>Feedback arrives late, conflicts across stakeholders, or disappears across tools.</p></div>
+            <div><h3>Reactive resourcing</h3><p class="layer-tag">Layer 3 · Lifecycles and timelines</p><p>Assignments are made after deadlines are already at risk.</p></div>
           </article>
           <article>
             <div class="problem-num">04</div>
-            <div><h3>Reactive resourcing</h3><p>Assignments are made after deadlines are already at risk.</p></div>
+            <div><h3>Approval bottlenecks</h3><p class="layer-tag">Layer 4 · Reviews and approvals</p><p>Feedback arrives late, conflicts across stakeholders, or disappears across tools.</p></div>
           </article>
           <article>
             <div class="problem-num">05</div>
-            <div><h3>Institutional dependence</h3><p>Critical processes live in the head of one producer, manager, or longtime employee.</p></div>
+            <div><h3>AI without controls</h3><p class="layer-tag">Layer 5 · AI-assisted production</p><p>Content volume increases faster than the organization’s ability to review, approve, track, and control it.</p></div>
           </article>
           <article>
             <div class="problem-num">06</div>
-            <div><h3>AI without governance</h3><p>Content volume increases faster than the organization’s ability to review, approve, track, and control it.</p></div>
+            <div><h3>No reliable visibility</h3><p class="layer-tag">Layer 6 · Reporting and governance</p><p>Leadership cannot see where work is stuck, how long it takes, or what is at risk.</p></div>
           </article>
         </div>
         <p class="consequence">The result is missed launches, expensive rework, excessive meetings, employee burnout, agency overages, and leadership without reliable visibility.</p>
+        <p class="payoff">Do the math on your own team: a 12-person team losing 3 hours a week each to chasing approvals, at $75 an hour, is about $130,000–$140,000 a year, depending on working weeks. That is an illustration, not a promise. The Reset is $7,500.</p>
+        <div class="field-note" style="margin-top:28px">We have seen the same six breaks on teams of 8 and teams of 80. The names change. The breaks do not.<span>Field note · November 2026</span></div>
       </div>
     </div>
   </section>
@@ -1121,24 +1177,18 @@ button:focus-visible,
                 <line x1="17.5" y1="8.5" x2="24" y2="6.5" stroke="#2a5a66" stroke-width="1.3"/>
               </svg>
             </div>
-            <p class="eyebrow">What We Build</p>
             <h2>A complete operating system for creative and marketing delivery.</h2>
             <p class="intro">Soren Rho turns the way work actually happens into a system the organization can run, measure, teach, and improve.</p>
-            <p class="support">The final engagement is not simply a handbook. It is a working operational model supported by workflows, templates, rules, checklists, training, and implementation guidance.</p>
+            <p class="support">Six layers, scored in the Reset, built in the Producer OS: intake, ownership, timelines, review gates, AI controls, and reporting.</p>
+            <p class="support">The end result is a working model, not a handbook that sits on a shelf.</p>
           </div>
           <div class="cap-grid">
             <article><h3>Intake and readiness</h3><p>Standards for what must be true before work starts.</p></article>
             <article><h3>Roles and decision rights</h3><p>Clear ownership for decisions, approvals, and handoffs.</p></article>
-            <article><h3>Project lifecycles</h3><p>Defined stages from request through completion.</p></article>
-            <article><h3>SLAs and timelines</h3><p>Service levels and schedules matched to real delivery needs.</p></article>
-            <article><h3>Resource allocation</h3><p>Assignment rules that reduce firefighting and hidden overload.</p></article>
+            <article><h3>Lifecycles and timelines</h3><p>Defined stages and timelines that fit how that team actually delivers.</p></article>
             <article><h3>Reviews and approvals</h3><p>Gates that keep feedback timely, visible, and usable.</p></article>
-            <article><h3>Feedback management</h3><p>Procedures for collecting, resolving, and recording feedback.</p></article>
-            <article><h3>Handoff and quality control</h3><p>Checks that reduce missed details before launch.</p></article>
-            <article><h3>Vendor and agency workflows</h3><p>Operating rules for external partners and shared ownership.</p></article>
-            <article><h3>Exceptions and escalation</h3><p>Paths for urgent work, blockers, and decision deadlocks.</p></article>
-            <article><h3>Reporting and governance</h3><p>Visibility for leadership without manual detective work.</p></article>
-            <article><h3>AI-assisted production workflows</h3><p>Controls for speed, review, approval, and governance.</p></article>
+            <article><h3>AI-assisted production</h3><p>Controls for speed, review, and approval.</p></article>
+            <article><h3>Reporting and governance</h3><p>Leaders can see where work is stuck, without chasing it down.</p></article>
           </div>
         </div>
       </div>
@@ -1150,34 +1200,33 @@ button:focus-visible,
       <source src="lighthouse-beam-sm.mp4" type="video/mp4">
     </video>
     <div class="wrap">
-      <p class="eyebrow">The Soren Rho Method</p>
-      <h2>Diagnose. Design. Build. Activate. Optimize.</h2>
-      <p class="intro">The work moves in sequence so leaders can see what is changing, teams can absorb it, and the system can hold under real operating conditions.</p>
+      <h2>Read. Design. Build. Activate. Optimize.</h2>
+      <p class="intro">The work moves in sequence, so a team can absorb one change before the next one lands.</p>
       <div class="steps">
         <article class="step">
           <p class="step-num">Step 1</p>
-          <h3>Diagnose</h3>
-          <p>Understand how work enters, moves, stalls, and finishes.</p>
+          <h3>Read</h3>
+          <p>A written read of how work enters, moves, stalls, and finishes. Scored, with the gaps named. This is the Creative Ops Reset.</p>
         </article>
         <article class="step">
           <p class="step-num">Step 2</p>
           <h3>Design</h3>
-          <p>Define the future workflow, ownership, rules, service levels, and decision structure.</p>
+          <p>Define the future workflow, ownership, rules, service levels, and decision structure. First half of the Producer OS Build.</p>
         </article>
         <article class="step">
           <p class="step-num">Step 3</p>
           <h3>Build</h3>
-          <p>Create the operating manual, workflows, templates, checklists, and governance assets.</p>
+          <p>Create the manual, workflows, templates, and checklists the team will actually use. Second half of the Producer OS Build.</p>
         </article>
         <article class="step">
           <p class="step-num">Step 4</p>
           <h3>Activate</h3>
-          <p>Train the team and test the system through real projects.</p>
+          <p>Train the team and test the system through real projects. Part of Activation.</p>
         </article>
         <article class="step">
           <p class="step-num">Step 5</p>
           <h3>Optimize</h3>
-          <p>Measure adoption, resolve friction, and improve the operating model.</p>
+          <p>Measure adoption, resolve friction, and improve how work moves. Part of Optimization.</p>
         </article>
       </div>
     </div>
@@ -1189,36 +1238,32 @@ button:focus-visible,
   <section class="section" id="services">
     <div class="wrap services-wrap">
       <div>
-        <p class="eyebrow">Services</p>
         <h2>Start with the problem. Build the system it requires.</h2>
-        <p class="intro">Most organizations begin with a Creative Operations Diagnosis. From there, Soren Rho can design the operating system and support its implementation.</p>
+        <p class="intro">Most organizations begin with a Creative Ops Reset. From there, Soren Rho can design the operating system and support its implementation.</p>
       </div>
       <div class="service-grid">
         <article class="service-card panel start-here">
           <p class="service-kicker">Start Here</p>
-          <h3>Creative Operations Diagnosis</h3>
-          <p>A fixed-fee assessment that shows where creative delivery is breaking, why it is happening, and what operating model is required to address it.</p>
+          <h3>Creative Ops Reset</h3>
+          <p>A fixed-fee written read that shows where creative delivery is breaking, why, and what to fix first. In writing, 10 business days from confirmed fit.</p>
           <div class="meta">
-            <span>Approximately 10 business days</span>
+            <span>10 business days from confirmed fit</span>
             <span>$7,500 fixed fee</span>
           </div>
           <ul>
-            <li>Leadership intake and stakeholder interviews</li>
-            <li>Current-state workflow map</li>
-            <li>Intake, tool, and communication audit</li>
-            <li>Bottleneck and operational-risk analysis</li>
-            <li>Prioritized findings brief</li>
-            <li>Future-state workflow recommendation</li>
-            <li>Executive readout and implementation roadmap</li>
-            <li>Defined scope for a Producer OS Build, when appropriate</li>
+            <li>Rubric scores for how work flows now</li>
+            <li>3–5 gaps, with evidence</li>
+            <li>90-day roadmap for what to fix first</li>
+            <li>Video walkthrough of the read</li>
           </ul>
-          <a class="btn btn-primary" href="#start-diagnosis">View Starting Options</a>
-          <p class="service-note">Pay in full, make the first payment, begin procurement, or meet with a senior Soren Rho lead to confirm fit.</p>
+          <p class="service-note">The intake is five written questions: what you make, how much of it, where it stalls, who decides, and what tools you already use. You can also send a sample brief, an approval thread, a tool export, or an org chart. That is what the gaps are scored against.</p>
+          <a class="btn btn-primary" href="#start-reset">View Starting Options</a>
+          <p class="service-note">Pay in full, make the first payment, or begin procurement. No call needed. Fit is confirmed in writing.</p>
         </article>
         <article class="service-card panel">
           <p class="service-kicker">Next Step</p>
           <h3>Producer OS Build</h3>
-          <p>A customized operating system that defines how work enters, who owns each decision, how projects move, and what happens when delivery goes off track.</p>
+          <p>An operating system built for that team. It defines how work enters, who owns each decision, how projects move, and what happens when delivery goes off track.</p>
           <div class="meta">
             <span>Approximately 6-10 weeks</span>
             <span>Starting at $25,000</span>
@@ -1226,25 +1271,25 @@ button:focus-visible,
           <ul>
             <li>Future-state workflows and service levels</li>
             <li>Roles, decision rights, and approval rules</li>
-            <li>Templates, governance standards, and an operations manual</li>
+            <li>Templates, rules, and an operations manual</li>
           </ul>
-          <p class="service-sequence">Usually scoped after the Creative Operations Diagnosis establishes what the organization needs.</p>
-          <a class="btn btn-secondary" href="fit-call-request.html">Book a 20-Minute Fit Call</a>
+          <p class="service-sequence">Usually scoped after the Creative Ops Reset establishes what the organization needs.</p>
+          <a class="btn btn-secondary" href="#start-reset">Start with the Reset</a>
         </article>
         <article class="service-card panel">
           <p class="service-kicker">Next Step</p>
           <h3>Activation and Optimization</h3>
-          <p>Implementation support that puts the Producer OS into daily use across the team, tools, and active work.</p>
+          <p>Help putting the Producer OS to work, day to day, with your team and tools.</p>
           <div class="meta">
-            <span>Scope and timing customized to the organization</span>
+            <span>Scope and timing set for that team</span>
           </div>
           <ul>
             <li>Tool configuration and pilot-project support</li>
             <li>Team training and leadership enablement</li>
             <li>Adoption tracking and workflow refinement</li>
           </ul>
-          <p class="service-sequence">Available after a Producer OS Build or for organizations that already have a defined operating model ready to implement.</p>
-          <a class="btn btn-secondary" href="fit-call-request.html">Book a 20-Minute Fit Call</a>
+          <p class="service-sequence">Available after a Producer OS Build, or for teams that already have a defined way of working and need help running it.</p>
+          <a class="btn btn-secondary" href="mailto:hello@sorenrho.com">Ask about Activation</a>
         </article>
       </div>
     </div>
@@ -1253,117 +1298,53 @@ button:focus-visible,
   <section class="section proof-band" id="producer-os">
     <div class="wrap">
       <header class="proof-head">
-        <p class="eyebrow">Inside the Producer OS</p>
-        <h2>One operating model connecting the entire creative-delivery lifecycle.</h2>
-        <p class="intro">High-volume creative work breaks when each team, project, and stakeholder follows a different process. The Producer OS creates one shared path from request through completion.</p>
+        <h2>The Producer OS: the same six layers, built for one team.</h2>
+        <p class="intro">The Reset scores six layers. The Build turns those scores into the system the team runs every day.</p>
       </header>
       <div class="proof-portfolio">
         <span class="proof-label">Six Connected Operating Layers</span>
-        <p>Soren Rho designs the system around the full path from intake to governance, so teams are not relying on scattered judgment, inconsistent handoffs, or a different process for every request.</p>
+        <p>1. Intake and readiness · 2. Roles and decision rights · 3. Lifecycles and timelines · 4. Reviews and approvals · 5. AI-assisted production · 6. Reporting and governance.</p>
       </div>
-      <div class="proof-support-grid">
-        <article class="proof-support-card">
-          <h3>1. Intake and readiness</h3>
-          <p>Work begins only when the request, assets, timing, and decision-makers are ready.</p>
-          <ul>
-            <li>Required request information</li>
-            <li>Readiness criteria</li>
-            <li>Acceptance or return rules</li>
-          </ul>
-        </article>
-        <article class="proof-support-card">
-          <h3>2. Ownership and decision rights</h3>
-          <p>Every stage has a clear owner, reviewer, approver, and escalation path.</p>
-          <ul>
-            <li>Roles and responsibilities</li>
-            <li>Decision authority</li>
-            <li>Escalation routes</li>
-          </ul>
-        </article>
-        <article class="proof-support-card">
-          <h3>3. Project lifecycle and service levels</h3>
-          <p>Different types of work follow defined stages and realistic timelines.</p>
-          <ul>
-            <li>Project categories</li>
-            <li>Lifecycle stages</li>
-            <li>Service-level expectations</li>
-          </ul>
-        </article>
-        <article class="proof-support-card">
-          <h3>4. Resource and capacity management</h3>
-          <p>Assignments reflect workload, required expertise, timing, and delivery risk.</p>
-          <ul>
-            <li>Assignment criteria</li>
-            <li>Capacity visibility</li>
-            <li>Vendor involvement</li>
-          </ul>
-        </article>
-        <article class="proof-support-card">
-          <h3>5. Review, approval, and handoff</h3>
-          <p>Feedback, decisions, and final delivery happen through controlled gates.</p>
-          <ul>
-            <li>Review rounds</li>
-            <li>Approval requirements</li>
-            <li>Quality-control checklists</li>
-          </ul>
-        </article>
-        <article class="proof-support-card">
-          <h3>6. Governance and improvement</h3>
-          <p>Leadership gains visibility into where work is moving, where it is stalling, and what needs to change.</p>
-          <ul>
-            <li>Status and risk reporting</li>
-            <li>Operational metrics</li>
-            <li>Process-improvement ownership</li>
-          </ul>
-        </article>
+      <p class="proof-connection">The full system is built for the client in the engagement, not published here. What is published here is the Reset, which shows how those six layers score today.</p>
+      <p class="proof-connection">The result is one model teams can run, teach, measure, and improve.</p>
+    </div>
+  </section>
+
+
+  <section class="section" id="sample-reset">
+    <div class="wrap">
+      <h2>What a Reset actually looks like.</h2>
+      <p class="intro">Example only. Not a client result. Names, numbers, and tools are invented to show the format.</p>
+      <div class="sample-grid">
+        <article class="panel" style="padding:24px"><h3>Rubric, example</h3><p>Intake and readiness: 2 of 5. Roles and decision rights: 2 of 5. Lifecycles and timelines: 3 of 5. Reviews and approvals: 1 of 5. AI-assisted production: 2 of 5. Reporting and governance: 2 of 5.</p></article>
+        <article class="panel" style="padding:24px"><h3>One gap, with evidence</h3><p>Gap: no approval gate. Evidence: in the sample brief, three versions of one asset were approved in three places. The launch shipped the wrong one. Fix: one named approver per asset, one recorded approval.</p></article>
+        <article class="panel" style="padding:24px"><h3>Roadmap slice</h3><p>Days 1-30: one intake form, one approver per asset. Days 31-60: standard timelines for the five most common jobs. Days 61-90: weekly report on where work is stuck.</p></article>
       </div>
-      <div class="proof-system">
-        <h3>What the organization receives</h3>
-        <p>Depending on scope, a Producer OS can include the workflow architecture, operating rules, decision structures, and implementation materials required to run the system with confidence.</p>
-      </div>
-      <div class="proof-deliverables" aria-label="Producer OS deliverables">
-        <div class="proof-deliverable">Current-state and future-state workflow maps</div>
-        <div class="proof-deliverable">Intake forms, readiness rules, and project-type service levels</div>
-        <div class="proof-deliverable">Roles, decision-rights, and escalation matrices</div>
-        <div class="proof-deliverable">Resource-assignment procedures and review frameworks</div>
-        <div class="proof-deliverable">Handoff, quality-control, and version-governance checklists</div>
-        <div class="proof-deliverable">Reporting standards, training materials, and an operations manual</div>
-      </div>
-      <p class="proof-connection">The result is not a collection of disconnected SOPs. It is one operating model teams can run, teach, measure, and improve.</p>
     </div>
   </section>
 
   <section class="section" id="sample-transformation">
     <div class="wrap">
-      <p class="eyebrow">Sample Transformation</p>
-      <h2>From reactive delivery to a controlled operating model.</h2>
+      <h2>From reactive delivery to a controlled way of working.</h2>
       <p class="intro">The shift is rarely about a single tool. It is about replacing improvisation with a repeatable path from request to completion.</p>
       <div class="flow-grid">
         <article class="flow-box panel before">
           <h3>Before</h3>
           <ul class="flow-steps">
-            <li><span>01</span>Work enters through Slack, email, meetings, and side conversations</li>
-            <li><span>02</span>Missing information</li>
-            <li><span>03</span>Unclear priority</li>
-            <li><span>04</span>Reactive assignment</li>
-            <li><span>05</span>Scattered feedback</li>
-            <li><span>06</span>Late approval</li>
-            <li><span>07</span>Rushed handoff</li>
-            <li><span>08</span>Missed launch</li>
+            <li><span>01</span>Work enters everywhere, with no complete brief</li>
+            <li><span>02</span>Missing information, unclear owner</li>
+            <li><span>03</span>Scattered feedback, late approval</li>
+            <li><span>04</span>Rushed handoff, missed launch</li>
           </ul>
         </article>
         <article class="flow-box panel after">
           <h3>After</h3>
           <ul class="flow-steps">
-            <li><span>01</span>Structured request</li>
-            <li><span>02</span>Readiness gate</li>
-            <li><span>03</span>Prioritization</li>
-            <li><span>04</span>Defined owner</li>
-            <li><span>05</span>Standard timeline</li>
-            <li><span>06</span>Controlled review</li>
-            <li><span>07</span>Recorded approval</li>
-            <li><span>08</span>Quality-assured handoff</li>
-            <li><span>09</span>Measured completion</li>
+            <li><span>01</span>Structured request, readiness gate</li>
+            <li><span>02</span>Defined owner, standard timeline</li>
+            <li><span>03</span>Controlled review</li>
+            <li><span>04</span>Recorded approval, quality-assured handoff</li>
+            <li><span>05</span>Measured completion</li>
           </ul>
         </article>
       </div>
@@ -1372,34 +1353,32 @@ button:focus-visible,
 
   <section class="section" id="about">
     <div class="wrap">
-      <p class="eyebrow">How Soren Rho Works</p>
-      <h2>Senior-led expertise, organized around the engagement.</h2>
+      <h2>One lead, from the read through to the build.</h2>
       <div class="about-grid">
         <article class="about-card panel">
-          <p>Soren Rho is a specialist creative-operations firm. Each engagement is structured around the organization’s workflows, tools, stakeholders, project types, and implementation requirements.</p>
-          <p>A senior engagement lead remains accountable for the operating model from diagnosis through implementation. Additional workflow, platform, documentation, training, or production specialists are added when the scope requires them.</p>
-          <p>Clients work directly with the people responsible for the thinking and delivery. There are no unnecessary consulting layers, oversized teams, or handoffs to junior staff unfamiliar with the operating problem.</p>
-          <p>Soren Rho does not become another permanent operational dependency. The engagement builds the structure, tools, and internal capability required for the organization to run the system itself.</p>
+          <p>Soren Rho is a small creative-operations firm. Each engagement is built around how that team actually works: its tools, its project types, and the people who have to live with the system after we leave.</p>
+          <p>One lead owns the read from start to finish. If a specialist is needed for a platform or a training piece, they come in for that piece only.</p>
+          <p>Clients work directly with the people doing the thinking. No layers, no oversized team, no handoff to someone who has never seen the problem.</p>
+          <p>Soren Rho does not stay on as a permanent dependency. The point is for the team to run the system itself when we are gone.</p>
         </article>
         <aside class="about-side panel">
-          <h3>The delivery model</h3>
+          <h3>How delivery works</h3>
           <ul>
-            <li>Senior accountability from diagnosis through implementation</li>
-            <li>A right-sized team assembled around the scope</li>
-            <li>Specialists assigned to defined areas of work</li>
-            <li>Direct access to the people designing the operating model</li>
-            <li>Clear ownership, deliverables, and decision paths</li>
-            <li>A system designed for the client to own after implementation</li>
+            <li>One lead owns it, from the Reset through to the build</li>
+            <li>A team sized to the work</li>
+            <li>Specialists brought in for one piece, when needed</li>
+            <li>Direct access to the people designing the system</li>
+            <li>Clear owners, clear deliverables, clear decisions</li>
+            <li>A system the client owns after the build</li>
           </ul>
         </aside>
       </div>
-      <p class="about-credential">Soren Rho’s methodology was developed from enterprise creative, marketing, production, and technology environments spanning retail media, global technology, advertising, education, and digital platforms.</p>
+      <p class="about-credential">The method comes from enterprise creative, marketing, and production work. Retail media, technology, advertising, education, and digital platforms. Places where a missed handoff costs real money.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <p class="eyebrow">Fit</p>
       <h2>Best suited to teams with recurring operational complexity.</h2>
       <div class="fit-grid">
         <article class="fit-box panel">
@@ -1407,8 +1386,8 @@ button:focus-visible,
           <ul>
             <li>Internal creative, content, communications, or marketing teams</li>
             <li>Agencies with recurring, multi-stakeholder delivery</li>
-            <li>Organizations managing recurring multi-stakeholder work, often 10 or more projects per month or a smaller number of high-risk initiatives</li>
-            <li>Teams experiencing approval, intake, ownership, or visibility problems</li>
+            <li>Teams doing 10 or more projects a month, or fewer high-risk ones</li>
+            <li>Teams where approvals, intake, ownership, or visibility keep breaking</li>
             <li>Organizations implementing or underusing Workfront, AEM, Asana, Monday, Jira, or similar systems</li>
             <li>Teams preparing for increased AI-assisted production</li>
           </ul>
@@ -1429,87 +1408,73 @@ button:focus-visible,
 
   <section class="section">
     <div class="wrap">
-      <p class="eyebrow">FAQ</p>
       <h2>Direct answers for teams evaluating the work.</h2>
       <div class="faq-grid">
         <article class="faq-item panel">
           <h3>Can we pay immediately?</h3>
-          <p>Yes. Organizations can pay the $7,500 Diagnosis fee in full through Stripe or begin with a $2,500 initial payment credited toward the full fee. Corporate buyers may request an invoice, ACH payment, purchase-order processing, or vendor onboarding.</p>
+          <p>Yes. Organizations can pay the $7,500 Reset fee in full through Stripe or begin with a $2,500 initial payment credited toward the full fee. Corporate buyers may request an invoice, ACH payment, purchase-order processing, or vendor onboarding.</p>
         </article>
         <article class="faq-item panel">
-          <h3>What happens during the 10-business-day Diagnosis?</h3>
-          <p>Soren Rho reviews the existing workflow, interviews the agreed stakeholders, examines the tools and operating materials, maps the current state, identifies the most consequential bottlenecks, and presents prioritized recommendations and a future-state direction. The schedule begins after payment, onboarding completion, and access to the agreed stakeholders and materials.</p>
+          <h3>What happens during the 10 business days?</h3>
+          <p>Soren Rho reads how work flows now from a short written intake. No interviews, no fit call. We score it, name the 3–5 gaps that matter most, and deliver the Reset in writing with a 90-day roadmap and a video walkthrough. The 10 business days start when fit is confirmed in writing.</p>
         </article>
         <article class="faq-item panel">
-          <h3>Who needs to participate?</h3>
-          <p>The engagement typically requires one executive or department leader, the person responsible for day-to-day delivery, and a representative group of stakeholders involved in intake, production, review, approval, or handoff. The exact interview group is confirmed during onboarding.</p>
+          <h3>What do we need to send?</h3>
+          <p>Five written answers, plus anything that shows how work moves now: a sample brief, an approval thread, a tool export, or an org chart. No interviews, no calls, no meeting.</p>
+        </article>
+        <article class="faq-item panel">
+          <h3>Who does the work, and is it confidential?</h3>
+          <p>One lead owns the read from start to finish. Specialists come in for one piece only, when needed. Your intake, briefs, and Reset are treated as confidential, and an NDA can be signed before you send anything.</p>
+        </article>
+        <article class="faq-item panel">
+          <h3>What if we are not a fit?</h3>
+          <p>We review your intake within 2 business days, before any analysis begins. If the Reset isn't a fit, we tell you in writing and refund your payment in full. Once we confirm fit in writing, work begins and the fee is non-refundable. If you change your mind before fit is confirmed, contact us within 14 days of payment for a refund, less a $250 processing fee.</p>
         </article>
         <article class="faq-item panel">
           <h3>What does the initial payment cover?</h3>
-          <p>The $2,500 initial payment is credited in full toward the $7,500 Creative Operations Diagnosis and begins onboarding. The remaining $5,000 is due before stakeholder interviews begin. Requested timing is recorded at checkout, and the engagement schedule is confirmed after onboarding materials are reviewed.</p>
-        </article>
-        <article class="faq-item panel">
-          <h3>Do we have to change project-management tools?</h3>
-          <p>No. Soren Rho designs the operating model first and then determines how it should live within the tools the organization already uses. New technology is recommended only when the current environment cannot support the required process.</p>
-        </article>
-        <article class="faq-item panel">
-          <h3>Is the deliverable just a handbook?</h3>
-          <p>No. The handbook is one component. An engagement may also include workflow maps, intake forms, project templates, decision matrices, SLAs, approval procedures, escalation paths, training materials, reporting requirements, and implementation support.</p>
-        </article>
-        <article class="faq-item panel">
-          <h3>Can you configure Workfront, AEM, or other platforms?</h3>
-          <p>Soren Rho can define the workflow, governance, requirements, templates, and configuration recommendations. Specialized platform configuration may be completed directly, collaboratively with the client’s administrators, or through an implementation partner depending on scope.</p>
-        </article>
-        <article class="faq-item panel">
-          <h3>How does an engagement begin?</h3>
-          <p>Most organizations begin with a Creative Operations Diagnosis. The diagnosis establishes the current state, identifies the most expensive sources of friction, and defines the appropriate implementation scope.</p>
-        </article>
-        <article class="faq-item panel">
-          <h3>Is this only for creative teams?</h3>
-          <p>The initial specialty is creative, marketing, content, communications, and production operations. The methodology can also support adjacent teams with recurring, multi-stakeholder delivery.</p>
+          <p>The $2,500 initial payment is credited in full toward the $7,500 Reset. The remaining $5,000 is due before the Reset pack is released. Delivery is 10 business days from confirmed fit, or on receipt of the balance, whichever is later.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section commitment-section" id="start-diagnosis">
+  <section class="section commitment-section" id="start-reset">
     <div class="wrap">
       <div class="commitment-head">
-        <p class="eyebrow">Start a Diagnosis</p>
         <h2>Choose how your organization would like to begin.</h2>
-        <p class="intro">The Creative Operations Diagnosis is a 10-business-day engagement with a fixed fee of $7,500. Pay in full, make the first payment, begin procurement, or meet with a senior Soren Rho lead to confirm fit.</p>
+        <p class="intro">The Creative Ops Reset is a 10-business-day engagement, counted from confirmed fit, with a fixed fee of $7,500. Pay in full, make the first payment, or begin procurement.</p>
       </div>
       <div class="commitment-grid">
         <article class="commitment-card panel recommended">
-          <h3>Begin the Diagnosis</h3>
+          <h3>Begin the Reset</h3>
           <p class="commitment-price">$7,500 paid in full</p>
           <p>Complete payment and move directly into onboarding. This is the simplest path for organizations ready to begin without additional billing or procurement steps.</p>
           <ul>
-            <li>Complete Diagnosis fee paid</li>
+            <li>Complete Reset fee paid</li>
             <li>Receipt and paid invoice issued by Stripe</li>
             <li>Immediate access to onboarding</li>
-            <li>Access to available kickoff windows</li>
-            <li>No remaining Diagnosis balance</li>
+            <li>Delivery date set from confirmed fit</li>
+            <li>No remaining Reset balance</li>
           </ul>
           <p class="checkout-note">Secure checkout and invoicing are provided by Stripe.</p>
-          <a class="btn btn-primary" href="https://book.stripe.com/6oUaEW0TFe8Q3dB4HweQM09" rel="noopener" aria-label="Pay in full and begin the Creative Operations Diagnosis with Stripe-hosted checkout">Pay in Full and Begin</a>
-          <p class="commitment-note">Engagement timing is confirmed after onboarding materials are received and reviewed. Purchasing records the requested start period but does not guarantee a specific date until confirmed by Soren Rho.</p>
+          <a class="btn btn-primary" href="https://book.stripe.com/6oUaEW0TFe8Q3dB4HweQM09" rel="noopener" aria-label="Pay in full and begin the Creative Ops Reset with Stripe-hosted checkout">Pay in Full and Begin</a>
+          <p class="commitment-note">Your delivery date is set from the day fit is confirmed.</p>
         </article>
         <article class="commitment-card panel">
           <h3>Begin with the Initial Payment</h3>
           <p class="commitment-price">$2,500 today</p>
-          <p>Begin onboarding while your organization completes the remaining payment or internal approval process. The $2,500 payment is credited in full toward the $7,500 Diagnosis.</p>
+          <p>Begin onboarding while your organization completes the remaining payment or internal approval process. The $2,500 payment is credited in full toward the $7,500 Reset.</p>
           <ul>
             <li>$2,500 paid today</li>
             <li>$5,000 remaining</li>
             <li>Immediate access to onboarding</li>
             <li>Requested timing recorded at checkout</li>
-            <li>Remaining balance due before stakeholder interviews</li>
+            <li>Remaining $5,000 due before the Reset pack is released</li>
           </ul>
           <p class="checkout-note">Secure checkout and invoicing are provided by Stripe.</p>
-          <a class="btn btn-secondary" href="https://book.stripe.com/7sYdR859V7KseWj8XMeQM0a" rel="noopener" aria-label="Begin the Creative Operations Diagnosis with a 2500 dollar initial payment in Stripe-hosted checkout">Begin with $2,500</a>
-          <p class="commitment-note">This is the first payment toward the complete Creative Operations Diagnosis, not a separate or reduced-scope service.</p>
-          <p class="commitment-support">Engagement timing is confirmed after onboarding materials are received and reviewed. Purchasing records the requested start period but does not guarantee a specific date until confirmed by Soren Rho.</p>
+          <a class="btn btn-secondary" href="https://book.stripe.com/7sYdR859V7KseWj8XMeQM0a" rel="noopener" aria-label="Begin the Creative Ops Reset with a 2500 dollar initial payment in Stripe-hosted checkout">Begin with $2,500</a>
+          <p class="commitment-note">This is the first payment toward the complete Creative Ops Reset, not a separate or reduced-scope service.</p>
+          <p class="commitment-support">Your delivery date is set from the day fit is confirmed.</p>
         </article>
         <article class="commitment-card panel">
           <h3>Begin Procurement</h3>
@@ -1518,13 +1483,6 @@ button:focus-visible,
           <a class="btn btn-secondary" href="procurement-request.html">Start Procurement</a>
           <p class="commitment-support">Soren Rho can provide an invoice, W-9, standard service scope, and available vendor documentation.</p>
         </article>
-        <article class="commitment-card panel">
-          <h3>Confirm Fit First</h3>
-          <p class="commitment-price">20-minute conversation</p>
-          <p>Meet with a senior Soren Rho lead to confirm that your operational challenge is within scope, the Creative Operations Diagnosis is the right starting point, and the engagement can work within your timeline and purchasing process.</p>
-          <a class="btn btn-secondary" href="fit-call-request.html">Book a 20-Minute Fit Call</a>
-          <p class="commitment-support">This focused conversation is designed to confirm fit and next steps. Detailed operational recommendations begin with the paid Diagnosis.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -1532,17 +1490,16 @@ button:focus-visible,
   <section class="section final-cta">
     <div class="wrap cta-grid">
       <div>
-        <p class="eyebrow">Start Here</p>
         <h2>Your next launch should not depend on someone remembering what happens next.</h2>
-        <p class="intro">Start with a Creative Operations Diagnosis. Soren Rho will map how work currently moves, identify where delivery is breaking, and define the operating model required to fix it.</p>
+        <p class="intro">Start with the read, not the rebuild. Soren Rho will show where the rocks are, and what to fix first. In writing.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#start-diagnosis">Choose How to Begin</a>
+          <a class="btn btn-primary" href="#start-reset">Choose How to Begin</a>
         </div>
       </div>
       <aside class="cta-box panel">
         <h3>Contact</h3>
-        <p>Questions about fit or procurement? Contact <a href="mailto:hello@sorenrho.com">hello@sorenrho.com</a>.</p>
-        <p>Clear process, direct communication, and senior-led engagement from the first conversation.</p>
+        <p>Questions about the Reset or procurement? Contact <a href="mailto:hello@sorenrho.com">hello@sorenrho.com</a>.</p>
+        <p>Clear process, direct answers, in writing from the start.</p>
       </aside>
     </div>
   </section>
@@ -1550,7 +1507,7 @@ button:focus-visible,
 
 <footer>
   <div class="wrap">
-    <p>Soren Rho builds customized creative operations systems for organizations whose work has outgrown their processes.</p>
+    <p>Soren Rho builds creative operations systems for teams whose work has outgrown their processes.</p>
     <p><a href="mailto:hello@sorenrho.com">hello@sorenrho.com</a></p>
     <p><a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
     <p>&copy; 2026 Pixique LLC d/b/a Soren Rho</p>
